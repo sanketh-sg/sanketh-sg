@@ -1,7 +1,7 @@
 ### <div align="center">I'm Sanketh, a full-time full-stack developer 👨‍💻</div>  
   
 
-- 🔭 I’m currently working on prost-go, CAP-ITIL project  
+- 🔭 I’m currently working on prost-go, conversational AI 
   
 
 - 🌱 I’m currently learning Golang and System Design  
