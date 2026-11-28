@@ -1,7 +1,6 @@
 ## Hi, I'm Sanketh 👋
 
-Software engineer with a foundation in enterprise communication systems — I work where the two meet.
-Today I focus on **backend & distributed systems**, **cloud-native engineering** and **observability**. Based in Bamberg, Germany 🇩🇪 (German B1).
+Software engineer with a foundation in enterprise communication systems — I work where the two meet with focus on **backend & distributed systems**, **cloud-native engineering** and **observability**. Based in Bamberg, Germany 🇩🇪 (German B1).
 
 🌐 **[sanketh-sg.github.io](https://sanketh-sg.github.io/)** · [LinkedIn](https://www.linkedin.com/in/sanketh-gopalli/) · [Email](mailto:sankethsg2944@gmail.com)
 
