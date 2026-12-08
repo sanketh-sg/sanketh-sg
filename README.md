@@ -8,7 +8,7 @@ Software engineer with a foundation in enterprise communication systems — I wo
 
 | Project | The hard part |
 |---|---|
-| ⭐ [**aws-serverless**](https://github.com/sanketh-sg/aws-serverless) | Serverless food-delivery backend built by hand — 16 Lambdas, 3 REST APIs, 6 DynamoDB tables; idempotent ordering with conditional writes, API Gateway → EventBridge/SQS without Lambda, Cognito auth, 54 tests that exposed 8 bugs in the AWS reference code |
+| [**aws-serverless**](https://github.com/sanketh-sg/aws-serverless) | Serverless food-delivery backend built by hand — 16 Lambdas, 3 REST APIs, 6 DynamoDB tables; idempotent ordering with conditional writes, API Gateway → EventBridge/SQS without Lambda, Cognito auth, 54 tests that exposed 8 bugs in the AWS reference code |
 | [**prost-go**](https://github.com/sanketh-sg/prost-go) | Go microservices behind a GraphQL gateway — saga orchestration, transactional outbox, RabbitMQ, database-per-service |
 | [**prost**](https://github.com/sanketh-sg/prost) | Spring Boot shop that can't oversell under concurrent checkout — pessimistic locks and atomic order placement |
 | [**buy-or-wait**](https://github.com/sanketh-sg/buy-or-wait-financial-decision-agent) | AI financial agent where the LLM never touches a number — every amount is deterministic Python, prompt-injection tested |
